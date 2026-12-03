@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "PokeCatch Keep Alive",
+  "version": "1.0.0",
+  "description": "Focus emulation for PokeCatch with automatic, always-on and off modes.",
+  "permissions": ["debugger", "storage", "alarms"],
+  "host_permissions": ["https://pokecatch-online.app/*", "https://pokecatch-online.netlify.app/*"],
+  "background": {"service_worker": "background.js"},
+  "action": {"default_title": "PokeCatch: cycle AUTO / ON / OFF"},
+  "minimum_chrome_version": "120"
+}
